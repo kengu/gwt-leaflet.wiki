@@ -2,4 +2,4 @@ The default Team Project clones the git repository into the current local worksp
 
 Fortunately, a small Eclipse Plugin named [GitLocalTeamProjectSet](http://code.google.com/p/eclipsetestingtools/wiki/GitLocalWorkingSets) solves this problem. Just follow the [installation instructions](http://code.google.com/p/eclipsetestingtools/wiki/GitLocalWorkingSets#Install) and you should find File -> Import -> Team -> "Git Local Team Project Set". Use this instead of the default Import "Team Project Set".  
 
-**Remember**: Choose a local directory **outside** the workspace directory when you are prompted by the directory selection dialog. For example **~/src/git** on linux and **c:/users/USER/src/git** (windows). 
+**Remember**: Choose a local directory **outside** the workspace directory when you are prompted by the directory selection dialog. For example **~/src/git** on linux and **c:/users/USER/src/git** on windows. 
