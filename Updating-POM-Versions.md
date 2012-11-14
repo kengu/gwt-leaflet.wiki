@@ -1,5 +1,5 @@
 ### Procedure
-1. cd \path\to\gwt-leaflet\src
+1. ```cd \path\to\gwt-leaflet\src```
 2. ```mvn release:update-versions -DautoVersionSubmodules=true```
 3. Enter new version when prompted and press enter
 
