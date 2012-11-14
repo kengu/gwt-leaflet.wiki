@@ -1,1 +1,2 @@
-[Maven release plugin setup guide for Git](Maven release plugin setup guide for Git   Avisi Blog)
+*[Maven release plugin setup guide for Git](http://blog.avisi.nl/2012/02/15/maven-release-plugin-setup-guide-for-git/)
+*[A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
