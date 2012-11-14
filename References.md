@@ -1,0 +1,1 @@
+[Maven release plugin setup guide for Git](Maven release plugin setup guide for Git   Avisi Blog)
