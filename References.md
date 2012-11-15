@@ -3,7 +3,7 @@
 * [Travis - secure-environment-variables](http://about.travis-ci.org/docs/user/build-configuration/#Secure-environment-variables)
 * [Deploy snapshots to Sonatype after Travis CI build](https://gist.github.com/4060735)
 * [Sonatype OSS Maven Repository Usage Guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide)
-* [How to generate PGP signatures with Maven]
+* [How to generate GPG signatures with Maven]
 (https://docs.sonatype.org/display/Repository/How+To+Generate+PGP+Signatures+With+Maven)
 * [How to change GPG passphrase] 
 (http://blog.zloether.com/2009/09/change-gpg-passphrase.html)
