@@ -10,3 +10,4 @@ This guide describes the following tasks
 * Deploy snapshots and staged releases to Maven repositories (Sonatype OSS)
 * Promote snapshots and staged releases to The Central Repository
 * [References](https://github.com/kengu/gwt-leaflet/wiki/References)
+* [Sonatype OSS Maven Repository Usage Guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide)
