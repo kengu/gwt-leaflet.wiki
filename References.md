@@ -9,5 +9,5 @@
 (http://blog.zloether.com/2009/09/change-gpg-passphrase.html)
 * [Maven settings and repositories](http://dev.clojure.org/display/doc/Maven+Settings+and+Repositories)
 * [Sonatyoe OSS Issue Tracker (jira)] (https://issues.sonatype.org/secure/Dashboard.jspa)
-* [Sonatype OSS Repository Hosting Service (Nexus)] (https://oss.sonatype.org/index.html)
+* [s] (https://oss.sonatype.org/index.html)
 * [Maven tips and tricks using github] (http://www.sonatype.com/people/2009/09/maven-tips-and-tricks-using-github/)
