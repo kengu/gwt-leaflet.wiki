@@ -5,3 +5,5 @@
 * [Sonatype OSS Maven Repository Usage Guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide)
 * [How to generate PGP signatures with Maven]
 (https://docs.sonatype.org/display/Repository/How+To+Generate+PGP+Signatures+With+Maven)
+* [How to change GPG passphrase] 
+(http://blog.zloether.com/2009/09/change-gpg-passphrase.html)
