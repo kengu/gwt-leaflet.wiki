@@ -3,6 +3,8 @@
 * [Maven release plugin setup guide for Git](http://blog.avisi.nl/2012/02/15/maven-release-plugin-setup-guide-for-git/)
 * [Maven settings and repositories](http://dev.clojure.org/display/doc/Maven+Settings+and+Repositories)
 * [Maven tips and tricks using github] (http://www.sonatype.com/people/2009/09/maven-tips-and-tricks-using-github/)
+* [Introduction to the lifecycle](http://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html)
+* 
 
 ### Git
 
