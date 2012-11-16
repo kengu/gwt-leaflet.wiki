@@ -11,3 +11,5 @@
 * [Sonatype OSS Issue Tracker (jira)](https://issues.sonatype.org)
 * [Sonatype OSS Repository Hosting Service (Nexus)](https://oss.sonatype.org/index.html)
 * [Maven tips and tricks using github] (http://www.sonatype.com/people/2009/09/maven-tips-and-tricks-using-github/)
+* [Managing Staging Repositories in Nexus](http://www.sonatype.com/books/nexus-book/reference/staging-sect-managing-staging.html)
+* [Managing Staging Repositories with the Nexus Maven Plugin](http://www.sonatype.com/books/nexus-book/reference/staging-sect-managing-plugin.html)
