@@ -6,6 +6,7 @@
 
 ### Git
 
+* [Squash commits with rebase](Squash-commits-with-rebase)
 * [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
 
 ### Travis CI
