@@ -1,4 +1,4 @@
-### gwt-maven-plugin will only gwt:compile automatically (on linux)
+### gwt-maven-plugin will only gwt:compile manually (on linux)
 
 1. ```> cd /tmp ```
 2. ```> rm gwt*```
