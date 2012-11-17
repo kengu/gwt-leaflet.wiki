@@ -9,6 +9,6 @@ This guide describes the following tasks
 * Prepare gwt-leaflet for deployment to Maven repositories (Sonatype OSS)
 * Deploy snapshots and staged releases to Maven repositories (Sonatype OSS)
 * Promote snapshots and staged releases to The Central Repository
+* [Troubleshooting](Troubleshooting)
 
 * [References](https://github.com/kengu/gwt-leaflet/wiki/References)
-
