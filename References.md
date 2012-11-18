@@ -32,6 +32,6 @@
 (http://blog.zloether.com/2009/09/change-gpg-passphrase.html)
 
 ### Google Web Toolkit
-
+* [Testing GWT code with Maven](http://mojo.codehaus.org/gwt-maven-plugin/user-guide/testing.html)
 * [Unit Testing GWT Applications with JUnit](https://developers.google.com/web-toolkit/doc/latest/tutorial/JUnit)
 * [Running all GWTTestCases with a GWTTestSuite – The Lean Way](https://www.devbliss.com/en/running-gwttestcases-with-a-gwttestsuite-the-lean-way/)
